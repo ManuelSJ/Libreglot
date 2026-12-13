@@ -818,15 +818,19 @@ main:has(.song-page) {
   .music-player .music-panel { flex-wrap: wrap; }
   .music-player .music-panel > .shrink-0:last-child,
   .music-player .dropdown { display: contents; }
-  .music-player .music-menu {
-    position: static;
-    order: 99;
-    flex-basis: calc(100% + 0.5rem);
-    width: auto;
-    max-width: none;
-    margin: 0.25rem 0.25rem 0.25rem -0.5rem;
-    transform-origin: top;
-  }
+    .music-player .music-menu {
+        position: fixed;
+        bottom: 9rem;
+        top: auto;
+        left: 1rem;
+        right: auto;
+        width: 16rem;
+        max-width: calc(100vw - 5rem);
+        max-height: calc(100dvh - 10rem);
+        overflow-y: auto;
+        transform-origin: bottom;
+        margin: 0;
+    }
 }
 /* Desktop: the station menu opens beside the sidebar, over the page, so it doesn't blend into the menu above it.
    Fixed, because the sidebar clips anything that sticks out of it (overflow-x: hidden). daisyUI gives the open
